@@ -1,1 +1,1 @@
-# App releases
+# Launcher releases
